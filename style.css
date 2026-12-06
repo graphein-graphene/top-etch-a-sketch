@@ -1,0 +1,24 @@
+.container {
+    display:flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    
+}
+.row {
+    display: flex;
+    flex: 1;
+}
+
+.square-div {
+    margin: 0px;
+    background-color: lightgray;
+    background-clip: content-box;
+    flex:1;
+}
+.square-div:hover {
+  background-color: black;
+}
+
+#clicked {
+    background-color: black;
+}
